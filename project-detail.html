@@ -1,54 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects - Samith Binda Pantho</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Detail &ndash; Samith Binda Pantho</title>
+<link rel="stylesheet" href="broadsheet.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <div class="container">
-        <div class="nav">
-            <div class="nav-brand">
-                <img src="profilePhoto.png" alt="Samith Pantho" class="profile-image">
-                <div class="brand-name">Samith Binda Pantho</div>
-            </div>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="projects.html" class="active">Projects</a></li>
-                    <li><a href="hobbies.html">Hobbies</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                
-                <button class="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
-            </nav>
-            <div class="mobile-menu-backdrop"></div>
-        </div>
+
+<div class="site-nav-wrap">
+  <div class="container">
+    <div class="nav">
+      <div class="nav-brand">
+        <img src="profilePhoto.png" alt="Samith Pantho" class="halftone">
+        <span>Samith Binda Pantho</span>
+      </div>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><i class="ph-duotone ph-list"></i></button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="projects.html" aria-current="page">Projects</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
+  </div>
+</div>
 
-    <!-- Projects Details -->
-    <section class="project-detail">
-        <!-- Project details will be loaded by JavaScript -->
-    </section>
+<div class="container page">
+  <div id="projectDetail"></div>
+</div>
 
+<!-- Footer -->
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <h3>Contact Me</h3>
+    <p>Email: <a href="mailto:samithbindapantho@hotmail.com">samithbindapantho@hotmail.com</a></p>
+    <p>Phone: +358417434881</p>
+    <p>Location: Tampere, Pirkanmaa, Finland</p>
+    <p class="copyright">&copy; Samith Binda Pantho 2025</p>
+  </div>
+</footer>
 
-    <!-- Footer -->
-    <footer id="contact">
-        <div class="container">
-            <h3>Contact Me</h3>
-            <p>Email: samithbindapantho@hotmail.com</p>
-            <p>Phone: +358417434881</p>
-            <p>Location: Tampere, Pirkanmaa, Finland</p>
-            <p>© Samith Binda Pantho 2023</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="project-data.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

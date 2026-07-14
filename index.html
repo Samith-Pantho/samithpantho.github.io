@@ -1,108 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Samith Binda Pantho - Software Developer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samith Binda Pantho &ndash; Software Developer</title>
+<link rel="stylesheet" href="broadsheet.css">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/duotone/style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <div class="container">
-        <div class="nav">
-            <div class="nav-brand">
-                <img src="profilePhoto.png" alt="Samith Pantho" class="profile-image">
-                <div class="brand-name">Samith Binda Pantho</div>
-            </div>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="hobbies.html">Hobbies</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-                
-                <button class="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
-            </nav>
-            <div class="mobile-menu-backdrop"></div>
-        </div>
+
+<div class="site-nav-wrap">
+  <div class="container">
+    <div class="nav">
+      <div class="nav-brand">
+        <img src="profilePhoto.png" alt="Samith Pantho" class="halftone">
+        <span>Samith Binda Pantho</span>
+      </div>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false"><i class="ph-duotone ph-list"></i></button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
+  </div>
+</div>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <h1>Software Developer</h1>
-            <p>Building reliable and scalable solutions by combining solid engineering with modern innovation. Expertise in backend development, microservices architecture, and seamless frontend integration.</p>
-            <div class="hero-buttons">
-                <a href="projects.html" class="btn btn-primary">View My Work</a>
-                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+<div class="container">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-kicker">Software Developer &middot; Tampere, Finland</div>
+        <h1>Backend-first. Full-stack fluent. AI-curious.</h1>
+        <p class="hero-lead">Full-stack developer building scalable solutions across enterprise banking, AI applications, and developer tools &mdash; combining solid backend engineering with modern frontend, local LLMs — always with clean architecture and scalable design. </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+
+      <!-- Project slider -->
+      <div class="hero-slider" id="heroSlider" hidden>
+        <button type="button" class="hero-slider-nav" id="heroPrev" aria-label="Previous project"><i class="ph-duotone ph-caret-left"></i></button>
+        <div class="card elev-md hero-feature-card">
+          <div>
+            <div class="hero-feature-head">
+              <div class="hero-feature-icon"><i class="ph-duotone" id="heroIcon"></i></div>
+              <span class="tag" id="heroBadge"></span>
             </div>
+            <div class="card-title hero-feature-title" id="heroTitle"></div>
+            <p class="card-body hero-feature-blurb" id="heroBlurb"></p>
+          </div>
+          <div class="hero-feature-foot">
+            <a href="javascript:void(0)" class="btn btn-ghost hero-feature-cta" id="heroOpen">View Details <i class="ph-duotone ph-arrow-right"></i></a>
+            <span class="hero-slider-count" id="heroCount"></span>
+          </div>
         </div>
-    </section>
+        <button type="button" class="hero-slider-nav" id="heroNext" aria-label="Next project"><i class="ph-duotone ph-caret-right"></i></button>
+      </div>
+    </div>
+  </section>
 
-    <!-- Skills Section -->
-    <section class="skills">
-        <div class="container">
-            <h2 class="section-title">Technical Expertise</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Backend Technologies</h3>
-                    <div class="skills-list">
-                        <div class="skill-item"><i class="fas fa-code"></i> ASP.NET Core</div>
-                        <div class="skill-item"><i class="fas fa-code"></i> C#</div>
-                        <div class="skill-item"><i class="fas fa-code"></i> Python (FastAPI)</div>
-                        <div class="skill-item"><i class="fas fa-database"></i> Entity Framework</div>
-                        <div class="skill-item"><i class="fas fa-database"></i> PL/SQL</div>
-                        <div class="skill-item"><i class="fas fa-server"></i> WCF</div>
-                        <div class="skill-item"><i class="fas fa-server"></i> MVC</div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Architecture & Practices</h3>
-                    <div class="skills-list">
-                        <div class="skill-item"><i class="fas fa-sitemap"></i> Microservices</div>
-                        <div class="skill-item"><i class="fas fa-plug"></i> RESTful APIs</div>
-                        <div class="skill-item"><i class="fas fa-cube"></i> SOLID Principles</div>
-                        <div class="skill-item"><i class="fas fa-code-branch"></i> DevOps</div>
-                        <div class="skill-item"><i class="fas fa-sync-alt"></i> CI/CD</div>
-                        <div class="skill-item"><i class="fas fa-file-alt"></i> Software Documentation</div>
-                        <div class="skill-item"><i class="fas fa-check-circle"></i> Quality Assurance</div>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Tools & Platforms</h3>
-                    <div class="skills-list">
-                        <div class="skill-item"><i class="fab fa-docker"></i> Docker</div>
-                        <div class="skill-item"><i class="fas fa-stream"></i> Apache Kafka</div>
-                        <div class="skill-item"><i class="fab fa-microsoft"></i> Azure</div>
-                        <div class="skill-item"><i class="fab fa-git-alt"></i> Git</div>
-                        <div class="skill-item"><i class="fas fa-database"></i> Oracle</div>
-                        <div class="skill-item"><i class="fas fa-database"></i> MySQL</div>
-                        <div class="skill-item"><i class="fas fa-desktop"></i> Visual Studio</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- Stats -->
+  <section class="stats-row">
+    <div>
+      <div class="cmyk-num"><span class="paper">5+</span><span class="plate plate-c" aria-hidden="true">5+</span></div>
+      <div class="stat-label">years experience</div>
+    </div>
+    <div>
+      <div class="cmyk-num"><span class="paper">10+</span><span class="plate plate-c" aria-hidden="true">10+</span></div>
+      <div class="stat-label">financial institutions served</div>
+    </div>
+    <div>
+      <div class="cmyk-num"><span class="paper">14+</span><span class="plate plate-c" aria-hidden="true">14</span></div>
+      <div class="stat-label">projects</div>
+    </div>
+  </section>
 
-    <!-- Contact Section -->
-    <footer id="contact">
-        <div class="container">
-            <h3>Contact Me</h3>
-            <p>Email: samithbindapantho@hotmail.com</p>
-            <p>Phone: +358417434881</p>
-            <p>Location: Tampere, Pirkanmaa, Finland</p>
-            <p>© Samith Binda Pantho 2025</p>
-        </div>
-    </footer>
+  <!-- Skills -->
+  <section class="section">
+    <h6>Technical Expertise</h6>
+    <h2>What I work with</h2>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </section>
+</div>
 
-    <script src="script.js"></script>
+<!-- Footer -->
+<footer class="site-footer" id="contact">
+  <div class="container">
+    <h3>Contact Me</h3>
+    <p>Email: <a href="mailto:samithbindapantho@hotmail.com">samithbindapantho@hotmail.com</a></p>
+    <p>Phone: +358417434881</p>
+    <p>Location: Tampere, Pirkanmaa, Finland</p>
+    <p class="copyright">&copy; Samith Binda Pantho 2025</p>
+  </div>
+</footer>
+
+<script src="project-data.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
